@@ -92,18 +92,18 @@ builder.Services.AddAuthentication(options =>
 
 var app = builder.Build();
 
-// АВТОМАТИЧЕСКОЕ СОЗДАНИЕ БАЗЫ ДАННЫХ
+// Автоматическое создание бд
 using (var scope = app.Services.CreateScope())
 {
     try
     {
         var dbContext = scope.ServiceProvider.GetRequiredService<ApplicationDbContext>();
         dbContext.Database.EnsureCreated();
-        Console.WriteLine("✅ Database created successfully!");
+        Console.WriteLine("Database created successfully!");
     }
     catch (Exception ex)
     {
-        Console.WriteLine($"❌ Database creation failed: {ex.Message}");
+        Console.WriteLine($"Database creation failed: {ex.Message}");
     }
 }
 

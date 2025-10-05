@@ -8,52 +8,91 @@ export interface BooksResponse {
 }
 
 export const bookService = {
-  // Получить все книги с пагинацией и фильтрами
   async getAll(query: BookQuery): Promise<BooksResponse> {
-    const params = new URLSearchParams();
-    
-    if (query.title) params.append('title', query.title);
-    if (query.author) params.append('author', query.author);
-    if (query.minRating !== undefined) params.append('minRating', query.minRating.toString());
-    if (query.maxRating !== undefined) params.append('maxRating', query.maxRating.toString());
-    if (query.sortBy) params.append('sortBy', query.sortBy);
-    if (query.isDescending !== undefined) params.append('isDesending', query.isDescending.toString());
-    
-    params.append('pageNumber', query.pageNumber.toString());
-    params.append('pageSize', query.pageSize.toString());
+    try {
+      const params = new URLSearchParams();
+      
+      if (query.title) params.append('title', query.title);
+      if (query.author) params.append('author', query.author);
+      if (query.minRating !== undefined) params.append('minRating', query.minRating.toString());
+      if (query.maxRating !== undefined) params.append('maxRating', query.maxRating.toString());
+      if (query.sortBy) params.append('sortBy', query.sortBy);
+      if (query.isDescending !== undefined) params.append('isDesending', query.isDescending.toString());
+      
+      params.append('pageNumber', query.pageNumber.toString());
+      params.append('pageSize', query.pageSize.toString());
 
-    const books = await apiClient<Book[]>(`/api/Book?${params.toString()}`);
-    return {
-      books: books,
-      totalCount: 0 // Заполним в компоненте
-    };
+      const books = await apiClient<Book[]>(`/api/Book?${params.toString()}`);
+      return {
+        books: books,
+        totalCount: 0 
+      };
+    } catch (error) {
+      if (error instanceof Error) {
+        throw new Error(`Не удалось загрузить книги: ${error.message}`);
+      }
+      throw new Error('Произошла ошибка при загрузке книг');
+    }
   },
 
-  // Получить одну книгу
   async getById(id: number): Promise<Book> {
-    return apiClient<Book>(`/api/Book/${id}`);
+    try {
+      return await apiClient<Book>(`/api/Book/${id}`);
+    } catch (error) {
+      if (error instanceof Error) {
+        if (error.message.includes('404')) {
+          throw new Error('Книга не найдена');
+        }
+        throw new Error(`Не удалось загрузить книгу: ${error.message}`);
+      }
+      throw new Error('Произошла ошибка при загрузке книги');
+    }
   },
 
-  // Создать книгу
   async create(formData: FormData): Promise<Book> {
-    return apiClient<Book>('/api/Book', {
-      method: 'POST',
-      body: formData,
-    });
+    try {
+      return await apiClient<Book>('/api/Book', {
+        method: 'POST',
+        body: formData,
+      });
+    } catch (error) {
+      if (error instanceof Error) {
+        throw new Error(`Не удалось создать книгу: ${error.message}`);
+      }
+      throw new Error('Произошла ошибка при создании книги');
+    }
   },
 
-  // Обновить книгу
   async update(id: number, formData: FormData): Promise<Book> {
-    return apiClient<Book>(`/api/Book/${id}`, {
-      method: 'PUT',
-      body: formData,
-    });
+    try {
+      return await apiClient<Book>(`/api/Book/${id}`, {
+        method: 'PUT',
+        body: formData,
+      });
+    } catch (error) {
+      if (error instanceof Error) {
+        if (error.message.includes('404')) {
+          throw new Error('Книга не найдена');
+        }
+        throw new Error(`Не удалось обновить книгу: ${error.message}`);
+      }
+      throw new Error('Произошла ошибка при обновлении книги');
+    }
   },
 
-  // Удалить книгу
   async delete(id: number): Promise<void> {
-    await apiClient(`/api/Book/${id}`, {
-      method: 'DELETE',
-    });
+    try {
+      await apiClient(`/api/Book/${id}`, {
+        method: 'DELETE',
+      });
+    } catch (error) {
+      if (error instanceof Error) {
+        if (error.message.includes('404')) {
+          throw new Error('Книга не найдена');
+        }
+        throw new Error(`Не удалось удалить книгу: ${error.message}`);
+      }
+      throw new Error('Произошла ошибка при удалении книги');
+    }
   }
 };

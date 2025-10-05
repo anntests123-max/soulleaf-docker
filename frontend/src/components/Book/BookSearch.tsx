@@ -21,12 +21,10 @@ const BookSearch: React.FC<Props> = ({ query, onQueryChange }) => {
   const [isExpanded, setIsExpanded] = useState(false);
   const [localQuery, setLocalQuery] = useState(query);
 
-  // Синхронизируем с внешним query
   useEffect(() => {
     setLocalQuery(query);
   }, [query]);
 
-  // Debounce для автоматического поиска
   useEffect(() => {
     const timer = setTimeout(() => {
       onQueryChange(localQuery);
@@ -59,7 +57,7 @@ const BookSearch: React.FC<Props> = ({ query, onQueryChange }) => {
       author: '',
       minRating: undefined,
       maxRating: undefined,
-      sortBy: query.sortBy, // Сохраняем текущую сортировку
+      sortBy: query.sortBy, 
       isDescending: query.isDescending,
       pageNumber: 1,
       pageSize: query.pageSize

@@ -15,7 +15,6 @@ const BookCard: React.FC<Props> = ({ book, onSelect }) => {
 
   return (
     <div className={styles.card} onClick={handleCardClick}>
-      {/* Обложка книги */}
       <div className={styles.coverContainer}>
         {book.coverImageUrl ? (
           <img 
@@ -29,7 +28,6 @@ const BookCard: React.FC<Props> = ({ book, onSelect }) => {
           </div>
         )}
         
-        {/* Рейтинг поверх картинки */}
         {book.rating !== null && (
           <div className={styles.ratingBadge}>
             ⭐ {book.rating}
@@ -37,7 +35,6 @@ const BookCard: React.FC<Props> = ({ book, onSelect }) => {
         )}
       </div>
 
-      {/* Информация о книге */}
       <div className={styles.infoContainer}>
         <h3 className={styles.title}>{book.title}</h3>
         <p className={styles.author}>{book.author}</p>

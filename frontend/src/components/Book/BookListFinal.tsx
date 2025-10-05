@@ -65,10 +65,8 @@ const BookListFinal: React.FC<Props> = ({ onBookSelect, onAddNewBook }) => {
         isDescending: sortOptions.isDescending
       };
       
-      // Используем bookService вместо прямого fetch
       const response = await bookService.getAll(queryWithPage);
       
-      // Получаем totalCount через отдельный запрос для headers
       const params = new URLSearchParams();
       if (queryWithPage.title) params.append('title', queryWithPage.title);
       if (queryWithPage.author) params.append('author', queryWithPage.author);
@@ -78,7 +76,7 @@ const BookListFinal: React.FC<Props> = ({ onBookSelect, onAddNewBook }) => {
       if (queryWithPage.isDescending !== undefined) params.append('isDesending', queryWithPage.isDescending.toString());
       
       params.append('pageNumber', '1');
-      params.append('pageSize', '1000'); // Большое число чтобы получить все для подсчета
+      params.append('pageSize', '1000'); 
 
       const url = `${API_BASE_URL}/api/Book?${params.toString()}`;
       const fetchResponse = await fetch(url, {
@@ -154,13 +152,11 @@ const BookListFinal: React.FC<Props> = ({ onBookSelect, onAddNewBook }) => {
           </button>
         </div>
 
-        {/* Компонент поиска */}
         <BookSearch 
           query={searchQuery}
           onQueryChange={handleSearchChange}
         />
 
-        {/* Кнопки сортировки */}
         <div className={styles.sortContainer}>
           <span className={styles.sortLabel}>Сортировка:</span>
           <button 
@@ -228,7 +224,6 @@ const BookListFinal: React.FC<Props> = ({ onBookSelect, onAddNewBook }) => {
         )}
       </div>
 
-      {/* Пагинация внизу */}
       {pagination.totalPages > 1 && (
         <div className={styles.pagination}>
           <button 

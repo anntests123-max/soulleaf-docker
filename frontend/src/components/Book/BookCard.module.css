@@ -1,4 +1,3 @@
-/* BookCard.module.css */
 .card {
   background: white;
   border-radius: 10px;
@@ -82,8 +81,8 @@
   -webkit-box-orient: vertical;
   overflow: hidden;
   text-overflow: ellipsis;
-  line-clamp: 2; /* Стандартное свойство */
-  box-orient: vertical; /* Стандартное свойство */
+  line-clamp: 2;
+  box-orient: vertical; 
 }
 
 .author {
@@ -96,8 +95,8 @@
   -webkit-box-orient: vertical;
   overflow: hidden;
   text-overflow: ellipsis;
-  line-clamp: 1; /* Стандартное свойство */
-  box-orient: vertical; /* Стандартное свойство */
+  line-clamp: 1; 
+  box-orient: vertical;
 }
 
 .pages {
@@ -107,7 +106,6 @@
   font-weight: 500;
 }
 
-/* Адаптивность */
 @media (max-width: 768px) {
   .card {
     height: 280px;

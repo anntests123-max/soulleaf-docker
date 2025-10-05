@@ -11,15 +11,12 @@ import { useBookDetails } from '../../hooks/useBookDetails';
 import { useQuotes } from '../../hooks/useQuotes';
 import { Book } from '../types';
 
-// Хук для автоматического изменения высоты textarea
 const useAutoResizeTextarea = (value: string) => {
   const textareaRef = useRef<HTMLTextAreaElement>(null);
 
   useEffect(() => {
     if (textareaRef.current) {
-      // Сбрасываем высоту чтобы получить правильный scrollHeight
       textareaRef.current.style.height = 'auto';
-      // Устанавливаем высоту based on scrollHeight
       textareaRef.current.style.height = `${textareaRef.current.scrollHeight}px`;
     }
   }, [value]);
@@ -31,7 +28,6 @@ const BookDetails: React.FC = () => {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
   
-  // ВСЯ логика книги через хук
   const { 
     book: editedBook, 
     isLoading: bookLoading, 
@@ -41,7 +37,6 @@ const BookDetails: React.FC = () => {
     setBook: setEditedBook
   } = useBookDetails(id);
 
-  // ВСЯ логика цитат через хук
   const { 
     quotes, 
     addQuote, 
@@ -49,11 +44,9 @@ const BookDetails: React.FC = () => {
     deleteQuote 
   } = useQuotes(id);
 
-  // Хуки для автоматического изменения высоты
   const titleTextareaRef = useAutoResizeTextarea(editedBook?.title || '');
   const authorTextareaRef = useAutoResizeTextarea(editedBook?.author || '');
 
-  // Только UI-состояние осталось здесь
   const [coverImage, setCoverImage] = useState<File | null>(null);
   const [removeCover, setRemoveCover] = useState(false);
   const [isDeleting, setIsDeleting] = useState(false);
@@ -61,14 +54,12 @@ const BookDetails: React.FC = () => {
   const [hasUnsavedChanges, setHasUnsavedChanges] = useState(false);
   const [originalBook, setOriginalBook] = useState<Book | null>(null);
 
-  // Сохраняем оригинальную книгу при загрузке
   useEffect(() => {
     if (editedBook && !originalBook) {
       setOriginalBook(editedBook);
     }
   }, [editedBook, originalBook]);
 
-  // ПРАВИЛЬНАЯ проверка на изменения
   useEffect(() => {
     if (originalBook && editedBook) {
       const hasChanges = 
@@ -87,7 +78,6 @@ const BookDetails: React.FC = () => {
     }
   }, [originalBook, editedBook, coverImage, removeCover]);
 
-  // Предупреждение при закрытии страницы
   useEffect(() => {
     const handleBeforeUnload = (e: BeforeUnloadEvent) => {
       if (hasUnsavedChanges) {
@@ -140,7 +130,6 @@ const BookDetails: React.FC = () => {
 
       const updatedBook = await updateBook(formData);
       
-      // ОБНОВЛЯЕМ оригинальную книгу после сохранения
       setOriginalBook(updatedBook);
       setCoverImage(null);
       setRemoveCover(false);

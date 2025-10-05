@@ -7,13 +7,11 @@ export const useQuotes = (bookId?: string) => {
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  // Загрузка всех цитат пользователя
   useEffect(() => {
     const loadQuotes = async () => {
       try {
         setIsLoading(true);
         const allQuotes = await quoteService.getAll();
-        // Фильтруем цитаты только для этой книги
         const bookQuotes = allQuotes.filter(quote => 
           bookId && quote.bookId === parseInt(bookId)
         );
@@ -28,13 +26,12 @@ export const useQuotes = (bookId?: string) => {
     loadQuotes();
   }, [bookId]);
 
-  // Добавление цитаты
   const addQuote = async (content: string, pageNumber?: number): Promise<Quote> => {
     if (!bookId) throw new Error('Book ID is required');
     
     const createDto: CreateQuoteDto = {
       content,
-      pageNumber: pageNumber || undefined // Преобразуем null/undefined в undefined
+      pageNumber: pageNumber || undefined 
     };
     
     const newQuote = await quoteService.create(parseInt(bookId), createDto);
@@ -42,11 +39,10 @@ export const useQuotes = (bookId?: string) => {
     return newQuote;
   };
 
-  // Обновление цитаты
   const updateQuote = async (id: number, content: string, pageNumber?: number): Promise<Quote> => {
     const updateDto: UpdateQuoteDto = {
       content,
-      pageNumber: pageNumber || undefined // Преобразуем null/undefined в undefined
+      pageNumber: pageNumber || undefined 
     };
     
     const updatedQuote = await quoteService.update(id, updateDto);
@@ -56,7 +52,6 @@ export const useQuotes = (bookId?: string) => {
     return updatedQuote;
   };
 
-  // Удаление цитаты
   const deleteQuote = async (id: number): Promise<void> => {
     await quoteService.delete(id);
     setQuotes(prev => prev.filter(quote => quote.id !== id));

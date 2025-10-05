@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import styles from './AddBookForm.module.css';
 import { API_BASE_URL } from '../../constants/config';
-import TiptapEditor from '../Common/TiptapEditor'; // ИМПОРТИРУЕМ РЕДАКТОР
+import TiptapEditor from '../Common/TiptapEditor'; 
 
 const AddBookForm: React.FC = () => {
   const navigate = useNavigate();
@@ -11,7 +11,7 @@ const AddBookForm: React.FC = () => {
     title: '',
     author: '',
     series: '',
-    description: '', // Теперь это будет HTML
+    description: '', 
     rating: '',
     pages: '',
     readDate: ''
@@ -28,7 +28,6 @@ const AddBookForm: React.FC = () => {
     }));
   };
 
-  // ОБРАБОТЧИК ДЛЯ ТЕКСТОВОГО РЕДАКТОРА
   const handleDescriptionChange = (htmlContent: string) => {
     setFormData(prev => ({
       ...prev,
@@ -155,7 +154,6 @@ const AddBookForm: React.FC = () => {
           />
         </div>
 
-        {/* Блок для загрузки обложки */}
         <div className={styles.formGroup}>
           <label htmlFor="coverImage" className={styles.fileUploadLabel}>
             Обложка книги
@@ -199,7 +197,6 @@ const AddBookForm: React.FC = () => {
           </p>
         </div>
 
-        {/* ЗАМЕНЯЕМ ТЕКСТОВОЕ ПОЛЕ НА ТЕКСТОВЫЙ РЕДАКТОР */}
         <div className={styles.formGroup}>
           <label>Заметки</label>
           <TiptapEditor

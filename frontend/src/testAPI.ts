@@ -6,7 +6,6 @@ export const testAPI = async () => {
     const token = localStorage.getItem('token');
     console.log('Токен в localStorage:', token);
     
-    // Простой запрос для проверки
     const books = await bookService.getAll({
       pageNumber: 1,
       pageSize: 25

@@ -12,28 +12,32 @@ const Register: React.FC<Props> = ({ onLogin }) => {
   const [username, setUsername] = useState('');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [isLoading, setIsLoading] = useState(false);
 
   const handleSubmit = async (event: React.FormEvent) => {
-  event.preventDefault();
+    event.preventDefault();
+    setIsLoading(true);
 
-  try {
-    const data = await authService.register({
-      username: username,
-      email: email,
-      password: password
-    });
+    try {
+      const data = await authService.register({
+        username: username,
+        email: email,
+        password: password
+      });
 
-    console.log('Успешная регистрация! Ответ:', data);
+      console.log('Успешная регистрация! Ответ:', data);
 
-    localStorage.setItem('token', data.token);
-    localStorage.setItem('userName', data.userName);
+      localStorage.setItem('token', data.token);
+      localStorage.setItem('userName', data.userName);
 
-    onLogin();
-  } catch (error) {
-    console.error('Ошибка регистрации:', error);
-    alert(error instanceof Error ? error.message : 'Ошибка регистрации');
-  }
-};
+      onLogin();
+    } catch (error) {
+      console.error('Ошибка регистрации:', error);
+      alert(error instanceof Error ? error.message : 'Произошла ошибка при регистрации');
+    } finally {
+      setIsLoading(false);
+    }
+  };
 
   return (
     <form onSubmit={handleSubmit} className="login-form">
@@ -47,6 +51,7 @@ const Register: React.FC<Props> = ({ onLogin }) => {
           value={username}
           onChange={(e) => setUsername(e.target.value)}
           required
+          disabled={isLoading}
         />
       </div>
 
@@ -58,6 +63,7 @@ const Register: React.FC<Props> = ({ onLogin }) => {
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           required
+          disabled={isLoading}
         />
       </div>
 
@@ -69,21 +75,26 @@ const Register: React.FC<Props> = ({ onLogin }) => {
           value={password}
           onChange={(e) => setPassword(e.target.value)}
           required
+          disabled={isLoading}
+          placeholder="Минимум 12 символов, заглавные, строчные, цифры и спецсимволы"
         />
       </div>
 
-      <button type="submit">Зарегистрироваться</button>
+      <button type="submit" disabled={isLoading}>
+        {isLoading ? 'Регистрация...' : 'Зарегистрироваться'}
+      </button>
 
       <p className="switch-text">
-  Уже есть аккаунт?{' '}
-  <button 
-    type="button" 
-    onClick={() => navigate('/login')} 
-    className="switch-button"
-  >
-    Войдите здесь
-  </button>
-</p>
+        Уже есть аккаунт?{' '}
+        <button 
+          type="button" 
+          onClick={() => navigate('/login')} 
+          className="switch-button"
+          disabled={isLoading}
+        >
+          Войдите здесь
+        </button>
+      </p>
     </form>
   );
 };

@@ -1,6 +1,6 @@
 import React from 'react';
 import TiptapEditor from '../Common/TiptapEditor';
-import styles from './BookEditor.module.css'; // ← ДОБАВИЛИ
+import styles from './BookEditor.module.css'; 
 
 interface Book {
   id: number;

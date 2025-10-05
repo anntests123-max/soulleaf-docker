@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Soulleaf")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b3f4bc6175b356cbc3385e4801eb087cb734e3eb")]
 [assembly: System.Reflection.AssemblyProductAttribute("Soulleaf")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Soulleaf")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

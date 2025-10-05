@@ -1,4 +1,3 @@
-/* QuotesSection.module.css */
 .addQuoteForm {
   background: #e8f5f3;
   padding: 1.5rem;
@@ -273,7 +272,6 @@
   transform: translateY(-1px);
 }
 
-/* Адаптивность */
 @media (max-width: 640px) {
   .quoteMeta {
     flex-direction: column;

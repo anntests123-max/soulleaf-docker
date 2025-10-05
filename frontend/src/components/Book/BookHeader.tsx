@@ -1,5 +1,5 @@
 import React from 'react';
-import styles from './BookHeader.module.css'; // ← ДОБАВИЛИ
+import styles from './BookHeader.module.css';
 
 interface BookHeaderProps {
   onBack: () => void;

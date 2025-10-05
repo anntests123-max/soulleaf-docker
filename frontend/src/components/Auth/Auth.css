@@ -1,4 +1,3 @@
-/* Общие стили для страницы аутентификации */
 .App {
   text-align: center;
   min-height: 100vh;
@@ -31,7 +30,6 @@
   font-size: 1.1rem;
 }
 
-/* Стили для форм */
 .login-form {
   display: flex;
   flex-direction: column;
@@ -44,7 +42,6 @@
   font-size: 1.5rem;
 }
 
-/* Стили для групп input */
 .input-group {
   display: flex;
   flex-direction: column;
@@ -73,7 +70,6 @@
   box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.1);
 }
 
-/* Стили для кнопок */
 .login-form button[type="submit"] {
   padding: 0.8rem;
   background-color: #35b5a4;
@@ -91,7 +87,6 @@
   background-color: #2fa394;
 }
 
-/* Стили для кнопок переключения между формами */
 .switch-button {
   background: none;
   border: none;

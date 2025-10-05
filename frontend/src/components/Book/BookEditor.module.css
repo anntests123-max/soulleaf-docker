@@ -1,4 +1,3 @@
-/* BookEditor.module.css */
 .metaGrid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -149,7 +148,6 @@
   background: white;
 }
 
-/* Адаптивность */
 @media (max-width: 640px) {
   .metaGrid {
     grid-template-columns: 1fr;

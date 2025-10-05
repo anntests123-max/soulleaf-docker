@@ -100,7 +100,6 @@
   background-color: #5a6268;
 }
 
-/* Адаптивность */
 @media (max-width: 1024px) {
   .search-row {
     grid-template-columns: repeat(2, 1fr);

@@ -1,5 +1,5 @@
   import React from 'react';
-  import styles from './BookStats.module.css'; // ← ДОБАВИЛИ
+  import styles from './BookStats.module.css'; 
 
   interface BookStatsProps {
     quotesCount: number;

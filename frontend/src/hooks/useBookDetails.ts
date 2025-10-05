@@ -8,7 +8,6 @@ export const useBookDetails = (bookId?: string) => {
   const [error, setError] = useState<string | null>(null);
   const [isSaving, setIsSaving] = useState(false);
 
-  // Загрузка книги
   useEffect(() => {
     const loadBook = async () => {
       if (!bookId) return;
@@ -27,24 +26,22 @@ export const useBookDetails = (bookId?: string) => {
     loadBook();
   }, [bookId]);
 
-  // Обновление книги
   const updateBook = async (formData: FormData): Promise<Book> => {
   if (!bookId) throw new Error('Book ID is required');
   
   try {
     setIsSaving(true);
     const updatedBook = await bookService.update(parseInt(bookId), formData);
-    setBook(updatedBook); // Обновляем состояние
-    return updatedBook; // ВОЗВРАЩАЕМ книгу!
+    setBook(updatedBook); 
+    return updatedBook;
   } catch (err) {
     setError(err instanceof Error ? err.message : 'Ошибка сохранения');
-    throw err; // Пробрасываем ошибку дальше
+    throw err; 
   } finally {
     setIsSaving(false);
   }
 };
 
-  // Удаление книги
   const deleteBook = async (): Promise<boolean> => {
     if (!bookId) return false;
     
@@ -64,6 +61,6 @@ export const useBookDetails = (bookId?: string) => {
     isSaving,
     updateBook,
     deleteBook,
-    setBook // Для локальных изменений
+    setBook 
   };
 };

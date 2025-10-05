@@ -90,7 +90,7 @@ const TiptapEditor: React.FC<TiptapEditorProps> = ({
   const [selectedFont, setSelectedFont] = useState('Arial, sans-serif');
   const [selectedSize, setSelectedSize] = useState('16px');
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [modalContent, setModalContent] = useState(value); // Отдельное состояние для модального окна
+  const [modalContent, setModalContent] = useState(value); 
   const textColorRef = useRef<HTMLDivElement>(null);
   const highlightColorRef = useRef<HTMLDivElement>(null);
 
@@ -132,14 +132,12 @@ const TiptapEditor: React.FC<TiptapEditorProps> = ({
     },
   });
 
-  // Синхронизация контента при изменении value извне
   useEffect(() => {
     if (editor && value !== editor.getHTML()) {
       editor.commands.setContent(value);
     }
   }, [value, editor]);
 
-  // При открытии модального окна синхронизируем контент
   useEffect(() => {
     if (isModalOpen) {
       setModalContent(value);
@@ -241,9 +239,7 @@ const TiptapEditor: React.FC<TiptapEditorProps> = ({
   };
 
   const handleModalClose = (finalContent: string) => {
-    // ПЕРЕДАЕМ ИЗМЕНЕННЫЙ КОНТЕНТ ОБРАТНО В ОСНОВНОЙ РЕДАКТОР
     onChange(finalContent);
-    // Синхронизируем с основным редактором
     if (editor && finalContent !== editor.getHTML()) {
       editor.commands.setContent(finalContent);
     }
@@ -251,7 +247,6 @@ const TiptapEditor: React.FC<TiptapEditorProps> = ({
   };
 
   const handleModalChange = (newValue: string) => {
-    // Обновляем состояние модального окна
     setModalContent(newValue);
   };
 

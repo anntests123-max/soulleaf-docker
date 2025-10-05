@@ -1,6 +1,3 @@
-// ==================== КНИГИ ====================
-
-// Полная книга с API
 export interface Book {
   id: number;
   title: string;
@@ -14,7 +11,6 @@ export interface Book {
   userId: string;
 }
 
-// Для создания книги (форма)
 export interface CreateBookDto {
   title: string;
   author: string;
@@ -26,7 +22,6 @@ export interface CreateBookDto {
   coverImage?: File;
 }
 
-// Для обновления книги (форма)
 export interface UpdateBookDto {
   title?: string;
   author?: string;
@@ -39,7 +34,6 @@ export interface UpdateBookDto {
   removeCover?: boolean;
 }
 
-// Укороченная версия для карточки
 export interface BookCardItem {
   id: number;
   title: string;
@@ -49,9 +43,6 @@ export interface BookCardItem {
   coverImageUrl: string | null;
 }
 
-// ==================== ЦИТАТЫ ====================
-
-// Цитата с API
 export interface Quote {
   id: number;
   content: string;
@@ -60,18 +51,15 @@ export interface Quote {
   bookId: number;
 }
 
-// Для создания/обновления цитаты (используем в сервисах)
 export interface CreateQuoteDto {
   content: string;
-  pageNumber?: number; // Здесь меняем null на undefined для совместимости
+  pageNumber?: number; 
 }
 
 export interface UpdateQuoteDto {
   content: string;
-  pageNumber?: number; // Здесь меняем null на undefined
+  pageNumber?: number; 
 }
-
-// ==================== АУТЕНТИФИКАЦИЯ ====================
 
 export interface LoginDto {
   username: string;
@@ -89,8 +77,6 @@ export interface AuthResponse {
   email: string;
   token: string;
 }
-
-// ==================== ПОИСК И ФИЛЬТРЫ ====================
 
 export interface BookQuery {
   title?: string;

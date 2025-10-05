@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Quote } from '../types';
-import styles from './QuotesSection.module.css'; // ← ДОБАВИЛИ
+import styles from './QuotesSection.module.css'; 
 
 interface QuotesSectionProps {
   quotes: Quote[];

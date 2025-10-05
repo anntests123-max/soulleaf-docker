@@ -19,7 +19,6 @@ const TextEditorModal: React.FC<TextEditorModalProps> = ({
 }) => {
   const [currentContent, setCurrentContent] = useState(value);
 
-  // Синхронизация при открытии модального окна
   useEffect(() => {
     if (isOpen) {
       setCurrentContent(value);
@@ -28,18 +27,15 @@ const TextEditorModal: React.FC<TextEditorModalProps> = ({
 
   const handleOverlayClick = (e: React.MouseEvent) => {
     if (e.target === e.currentTarget) {
-      // При закрытии через клик на оверлей передаем текущий контент
       onClose(currentContent);
     }
   };
 
   const handleDoneClick = () => {
-    // При нажатии "Готово" передаем текущий контент
     onClose(currentContent);
   };
 
   const handleCloseClick = () => {
-    // При нажатии на крестик тоже передаем текущий контент
     onClose(currentContent);
   };
 
@@ -64,7 +60,7 @@ const TextEditorModal: React.FC<TextEditorModalProps> = ({
             value={currentContent}
             onChange={handleContentChange}
             placeholder={placeholder}
-            showExpandButton={false} // В модальном окне скрываем кнопку расширения
+            showExpandButton={false} 
           />
         </div>
         <div className="modal-footer">
