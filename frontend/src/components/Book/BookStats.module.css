@@ -1,0 +1,29 @@
+/* BookStats.module.css */
+.bookStats {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.statItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #f1f3f4;
+}
+
+.statItem:lastChild {
+  border-bottom: none;
+}
+
+.statLabel {
+  color: #6c757d;
+  font-weight: 500;
+}
+
+.statValue {
+  font-weight: 600;
+  color: #2c3e50;
+}

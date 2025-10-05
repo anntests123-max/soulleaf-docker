@@ -1,0 +1,83 @@
+.coverContainer {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.bookCover {
+  width: 200px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  margin-bottom: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.bookCover:hover {
+  transform: scale(1.02);
+}
+
+.coverPlaceholder {
+  width: 200px;
+  height: 300px;
+  background: linear-gradient(135deg, #56c7b8 0%, #d6aaff 100%);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  margin: 0 auto 1rem auto;
+}
+
+.bookIcon {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.coverActions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.coverBtn {
+  padding: 0.6rem 1rem;
+  border: 2px solid;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.uploadBtn {
+  background: #5bb5a9;
+  color: white;
+  border-color: #5bb5a9;
+}
+
+.uploadBtn:hover {
+  background: #4d968c;
+  border-color: #4d968c;
+  transform: translateY(-1px);
+}
+
+.removeBtn {
+  background: #dc3545;
+  color: white;
+  border-color: #dc3545;
+}
+
+.removeBtn:hover {
+  background: #c82333;
+  border-color: #c82333;
+  transform: translateY(-1px);
+}
+
+.fileInput {
+  display: none;
+}

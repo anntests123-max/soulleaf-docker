@@ -1,0 +1,296 @@
+/* QuotesSection.module.css */
+.addQuoteForm {
+  background: #e8f5f3;
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  border: 2px solid #b2dfdb;
+}
+
+.addQuoteForm h3 {
+  color: #2c5530;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.quoteTextarea {
+  width: 100%;
+  padding: 1rem;
+  border: 2px solid #b2dfdb;
+  border-radius: 8px;
+  font-size: 1rem;
+  line-height: 1.6;
+  resize: vertical;
+  min-height: 80px;
+  margin-bottom: 1rem;
+  transition: all 0.3s ease;
+  background: #fafdfb;
+  font-family: inherit;
+}
+
+.quoteTextarea:focus {
+  outline: none;
+  border-color: #56c7b8;
+  box-shadow: 0 0 0 3px rgba(86, 199, 184, 0.1);
+  background: white;
+}
+
+.quoteMeta {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.pageInput {
+  padding: 0.5rem;
+  border: 2px solid #b2dfdb;
+  border-radius: 6px;
+  width: 100px;
+  background: #fafdfb;
+}
+
+.pageInput:focus {
+  outline: none;
+  border-color: #56c7b8;
+  background: white;
+}
+
+.quoteActions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.addBtn {
+  padding: 0.5rem 1rem;
+  background: #56c7b8;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.addBtn:hover {
+  background: #3c9c90;
+  transform: translateY(-1px);
+}
+
+.cancelBtn {
+  padding: 0.5rem 1rem;
+  background: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.cancelBtn:hover {
+  background: #5a6268;
+  transform: translateY(-1px);
+}
+
+.showAddQuoteBtn {
+  width: 100%;
+  padding: 1rem;
+  background: #e8f5f3;
+  border: 2px dashed #56c7b8;
+  border-radius: 12px;
+  color: #2c5530;
+  cursor: pointer;
+  font-weight: 500;
+  margin-bottom: 2rem;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.showAddQuoteBtn:hover {
+  background: #d0ece7;
+  border-color: #3c9c90;
+}
+
+.quotesList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.noQuotes {
+  text-align: center;
+  padding: 3rem;
+  color: #3c9c90;
+  background: #f0fdfa;
+  border-radius: 12px;
+  border: 2px dashed #b2dfdb;
+}
+
+.noQuotes p:first-child {
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: #2c5530;
+}
+
+.quoteCard {
+  background: #f8fefd;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border-left: 4px solid #56c7b8;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(86, 199, 184, 0.1);
+}
+
+.quoteCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(86, 199, 184, 0.2);
+  border-left: 4px solid #3c9c90;
+}
+
+.quoteContent p {
+  margin: 0;
+  font-style: italic;
+  line-height: 1.6;
+  color: #2c5530;
+  font-size: 1.1rem;
+}
+
+.quoteFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #e0f2e9;
+}
+
+.quoteInfo {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.9rem;
+  color: #3c9c90;
+}
+
+.quoteActions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.editQuoteBtn, .deleteQuoteBtn {
+  padding: 0.25rem 0.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  border-radius: 4px;
+}
+
+.editQuoteBtn:hover {
+  color: #56c7b8;
+  background: #e8f5f3;
+  transform: scale(1.1);
+}
+
+.deleteQuoteBtn:hover {
+  color: #e53e3e;
+  background: #ffebee;
+  transform: scale(1.1);
+}
+
+.quoteEdit {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.editTextarea {
+  width: 100%;
+  padding: 1rem;
+  border: 2px solid #56c7b8;
+  border-radius: 8px;
+  font-size: 1rem;
+  line-height: 1.6;
+  resize: vertical;
+  min-height: 80px;
+  background: #fafdfb;
+  font-family: inherit;
+}
+
+.editTextarea:focus {
+  outline: none;
+  background: white;
+}
+
+.editActions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.editPageInput {
+  padding: 0.5rem;
+  border: 2px solid #56c7b8;
+  border-radius: 6px;
+  width: 80px;
+  background: #fafdfb;
+}
+
+.editPageInput:focus {
+  outline: none;
+  background: white;
+}
+
+.saveEditBtn, .cancelEditBtn {
+  padding: 0.5rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.saveEditBtn {
+  background: #56c7b8;
+  color: white;
+}
+
+.saveEditBtn:hover {
+  background: #3c9c90;
+  transform: translateY(-1px);
+}
+
+.cancelEditBtn {
+  background: #6c757d;
+  color: white;
+}
+
+.cancelEditBtn:hover {
+  background: #5a6268;
+  transform: translateY(-1px);
+}
+
+/* Адаптивность */
+@media (max-width: 640px) {
+  .quoteMeta {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .quoteFooter {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+  
+  .quoteActions {
+    align-self: flex-end;
+  }
+  
+  .editActions {
+    justify-content: center;
+  }
+}

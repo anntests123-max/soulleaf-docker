@@ -1,0 +1,375 @@
+/* TiptapEditor.css - БОЛЬШАЯ ВЫСОТА ДЕФОЛТНОГО РЕДАКТОРА */
+
+.tiptap-editor {
+  border: 2px solid #e0f2e9;
+  border-radius: 12px;
+  background: white;
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(86, 199, 184, 0.1);
+  position: relative;
+}
+
+.tiptap-editor .toolbar {
+  padding: 0.8rem;
+  border-bottom: 1px solid #e0f2e9;
+  background: linear-gradient(135deg, #f8fdfb 0%, #e8f5f3 100%);
+  position: relative;
+  z-index: 2;
+}
+
+.format-buttons {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.tiptap-editor .toolbar button,
+.tiptap-editor .toolbar select {
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #b2dfdb;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.2s ease;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #333;
+  font-family: inherit;
+}
+
+.tiptap-editor .toolbar button:hover:not(:disabled),
+.tiptap-editor .toolbar select:hover {
+  background: #e8f5f3;
+  border-color: #56c7b8;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(86, 199, 184, 0.1);
+}
+
+.tiptap-editor .toolbar button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.tiptap-editor .toolbar button:disabled:hover {
+  background: white;
+  border-color: #b2dfdb;
+}
+
+.tiptap-editor .toolbar button.active {
+  background: #56c7b8 !important;
+  color: white !important;
+  border-color: #56c7b8 !important;
+}
+
+.font-select,
+.font-size-select {
+  min-width: 120px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%233c9c90' viewBox='0 0 16 16'%3E%3Cpath d='M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0zM4.5 7.5h7a.5.5 0 0 1 0 1h-7a.5.5 0 0 1 0-1z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.5rem center;
+  background-size: 12px 8px;
+  padding-right: 2rem;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+.font-select {
+  min-width: 140px;
+  font-family: inherit !important;
+}
+
+.font-select option {
+  font-family: inherit;
+  padding: 0.4rem;
+  font-size: 13px;
+}
+
+.remove-format-btn {
+  background: #f8fdfb !important;
+  border: 1px solid #ffcdd2 !important;
+  color: #d32f2f !important;
+}
+
+.remove-format-btn:hover {
+  background: #ffebee !important;
+  border-color: #e53e3e !important;
+}
+
+/* ОСНОВНОЕ ИЗМЕНЕНИЕ - БОЛЬШАЯ ВЫСОТА ДЕФОЛТНОГО РЕДАКТОРА */
+.tiptap-editor .editor-container {
+  padding: 1.5rem;
+  background: #ffffff;
+  width: 100%;
+  max-width: 100%;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  hyphens: auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* ДЕФОЛТНЫЙ РЕДАКТОР - автоувеличение до ~70 строк (1750px), потом прокрутка */
+.tiptap-editor:not(.modal-editor) .editor-container {
+  max-height: 1500px; /* Примерно 70 строк по 25px */
+  overflow-y: auto; /* Прокрутка после превышения лимита */
+}
+
+/* РАСШИРЕННЫЙ РЕДАКТОР в модальном окне - всегда прокрутка */
+.modal-editor-container .tiptap-editor .editor-container {
+  max-height: none;
+  height: 100%;
+  overflow-y: auto;
+}
+
+.tiptap-editor .ProseMirror {
+  min-height: 150px;
+  outline: none;
+  font-family: inherit;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #2d3748;
+  width: 100%;
+  max-width: 100%;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  word-break: break-word;
+  hyphens: auto;
+}
+
+.tiptap-editor .ProseMirror:focus {
+  outline: none;
+}
+
+.tiptap-editor .ProseMirror p {
+  margin: 0.8rem 0;
+  font-size: 1.05rem;
+}
+
+.tiptap-editor .ProseMirror h1 {
+  font-size: 2.2rem;
+  margin: 1.5rem 0 0.8rem 0;
+  color: #2c5530;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.tiptap-editor .ProseMirror h2 {
+  font-size: 1.8rem;
+  margin: 1.3rem 0 0.7rem 0;
+  color: #2c5530;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.tiptap-editor .ProseMirror h3 {
+  font-size: 1.5rem;
+  margin: 1.1rem 0 0.6rem 0;
+  color: #2c5530;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.tiptap-editor .ProseMirror ul,
+.tiptap-editor .ProseMirror ol {
+  padding-left: 2rem;
+  margin: 0.8rem 0;
+}
+
+.tiptap-editor .ProseMirror blockquote {
+  border-left: 4px solid #56c7b8;
+  padding-left: 1.5rem;
+  margin: 1.2rem 0;
+  font-style: italic;
+  color: #4a5568;
+  background: #f0fdfa;
+  padding: 1.2rem;
+  border-radius: 0 8px 8px 0;
+}
+
+.tiptap-editor .ProseMirror p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  color: #b2dfdb;
+  pointer-events: none;
+  height: 0;
+  font-style: italic;
+}
+
+.color-palette {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: white;
+  border: 2px solid #e0f2e9;
+  border-radius: 8px;
+  padding: 0.8rem;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 0.4rem;
+  z-index: 1000;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  margin-top: 0.5rem;
+  max-width: 350px;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.color-option {
+  width: 18px;
+  height: 18px;
+  border: 2px solid #e0f2e9;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.color-option:hover {
+  transform: scale(1.4);
+  border-color: #56c7b8;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  z-index: 2;
+}
+
+.color-picker-container {
+  position: relative;
+  display: inline-block;
+}
+
+.color-option[style*="transparent"] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  font-weight: bold;
+  font-size: 8px;
+}
+
+.expand-button {
+  background: linear-gradient(135deg, #ff9f43 0%, #feca57 100%) !important;
+  color: white !important;
+  border: none !important;
+  padding: 0.5rem 0.7rem !important;
+  border-radius: 6px !important;
+  cursor: pointer !important;
+  font-size: 1rem !important;
+  transition: all 0.3s ease !important;
+}
+
+.expand-button:hover {
+  background: linear-gradient(135deg, #feca57 0%, #ff9f43 100%) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 8px rgba(254, 202, 87, 0.3) !important;
+}
+
+/* Стили для скроллбара */
+.tiptap-editor .editor-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.tiptap-editor .editor-container::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.tiptap-editor .editor-container::-webkit-scrollbar-thumb {
+  background: #56c7b8;
+  border-radius: 4px;
+}
+
+.tiptap-editor .editor-container::-webkit-scrollbar-thumb:hover {
+  background: #3c9c90;
+}
+
+@media (max-width: 768px) {
+  .tiptap-editor .toolbar {
+    padding: 0.6rem;
+  }
+  
+  .format-buttons {
+    gap: 0.3rem;
+  }
+  
+  .tiptap-editor .toolbar button,
+  .tiptap-editor .toolbar select {
+    padding: 0.4rem 0.6rem;
+    font-size: 0.8rem;
+    height: 30px;
+  }
+  
+  .font-select,
+  .font-size-select {
+    min-width: 100px;
+    padding-right: 1.5rem;
+    font-size: 0.8rem;
+  }
+  
+  .tiptap-editor .editor-container {
+    padding: 1rem;
+  }
+  
+  /* На мобильных уменьшаем максимальную высоту дефолтного редактора */
+  .tiptap-editor:not(.modal-editor) .editor-container {
+    max-height: 1000px; /* ~40 строк на мобильных */
+  }
+  
+  .color-palette {
+    grid-template-columns: repeat(6, 1fr);
+    max-width: 250px;
+  }
+  
+  .expand-button {
+    padding: 0.4rem 0.6rem !important;
+    font-size: 0.9rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .format-buttons {
+    gap: 0.3rem;
+    justify-content: center;
+  }
+  
+  .tiptap-editor .toolbar button,
+  .tiptap-editor .toolbar select {
+    padding: 0.35rem 0.5rem;
+    font-size: 0.75rem;
+    height: 28px;
+    min-width: auto;
+  }
+  
+  .font-select,
+  .font-size-select {
+    min-width: 80px;
+    font-size: 0.7rem;
+    padding-right: 1.2rem;
+  }
+  
+  .color-palette {
+    grid-template-columns: repeat(5, 1fr);
+    max-width: 220px;
+    right: -10px;
+  }
+  
+  .color-option {
+    width: 16px;
+    height: 16px;
+  }
+  
+  .expand-button {
+    padding: 0.35rem 0.5rem !important;
+    font-size: 0.85rem !important;
+  }
+  
+  .tiptap-editor .editor-container {
+    padding: 0.8rem;
+  }
+}

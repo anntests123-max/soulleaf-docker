@@ -1,0 +1,472 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\14b559fa-5d4e-4a5f-83da-802d0cd84b79_злой король.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/14b559fa-5d4e-4a5f-83da-802d0cd84b79_злой король.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>dksp21sfl9</Fingerprint>
+      <Integrity>Iz3bRz9qbLrtD6in8OQPq39pWNqnE31Rzht5eN5BtPE=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\14b559fa-5d4e-4a5f-83da-802d0cd84b79_злой король.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\1993621b-4edb-4211-9b82-c6550073bc48_орден крона армия свободы.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/1993621b-4edb-4211-9b82-c6550073bc48_орден крона армия свободы.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>13vqc5qiom</Fingerprint>
+      <Integrity>3f/DoRJ9mpAw3jLHixc2htzkVRS+byiVp7b3hW63GbY=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\1993621b-4edb-4211-9b82-c6550073bc48_орден крона армия свободы.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\1e20142a-7b95-4dc1-80dd-56181a3cacd2_неночь.webp'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/1e20142a-7b95-4dc1-80dd-56181a3cacd2_неночь.webp</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>nhoclccgpg</Fingerprint>
+      <Integrity>+6sk2nDJLmJyNG/WEr7FmGr9tCTa5pVilkAUXFWc1Ps=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\1e20142a-7b95-4dc1-80dd-56181a3cacd2_неночь.webp'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\238586ca-f29f-48a1-a421-b1e60739647a_латунныйГород.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/238586ca-f29f-48a1-a421-b1e60739647a_латунныйГород.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>93niwqiuwp</Fingerprint>
+      <Integrity>m1IbLZFd5D/A7n2QyyBl8qeYZrAYA9aPJnE9FBZ+hQQ=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\238586ca-f29f-48a1-a421-b1e60739647a_латунныйГород.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\265ff8aa-baf1-4605-9e98-65f5703ef0a0_годсгр.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/265ff8aa-baf1-4605-9e98-65f5703ef0a0_годсгр.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>2i4yc07md9</Fingerprint>
+      <Integrity>tjhAZzFf7VWIfzosimWIcUPtAtaPmmCbC4EY86o2/aU=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\265ff8aa-baf1-4605-9e98-65f5703ef0a0_годсгр.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\27fbbf2a-5d52-4f01-8708-82fa86b2f382_господин демиург.jfif'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/27fbbf2a-5d52-4f01-8708-82fa86b2f382_господин демиург.jfif</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>9v3ogimuqe</Fingerprint>
+      <Integrity>laHTb2s4OuNs4tn9vutH/L/DzX545rM/1lrTmgodGfU=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\27fbbf2a-5d52-4f01-8708-82fa86b2f382_господин демиург.jfif'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\3a3110a1-862a-4211-872c-0ad5140e878a_тень и кость.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/3a3110a1-862a-4211-872c-0ad5140e878a_тень и кость.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>3wwzgxifaz</Fingerprint>
+      <Integrity>Q6X9spLNqAZUg3uU/0WxOtjWQJVmO6Lqqck+oW30aaA=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\3a3110a1-862a-4211-872c-0ad5140e878a_тень и кость.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\4112d91f-76da-4765-ad6f-c736cb5c7927_ментор черногопаука.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/4112d91f-76da-4765-ad6f-c736cb5c7927_ментор черногопаука.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>9obhyw1mnd</Fingerprint>
+      <Integrity>WccbHPXizsBgE9/6wm2zecvI8OGGeB532MLwqy5f/R4=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\4112d91f-76da-4765-ad6f-c736cb5c7927_ментор черногопаука.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\4733f0a9-defa-4359-b7ae-fa461ea9cb07_дочери мелиры.jfif'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/4733f0a9-defa-4359-b7ae-fa461ea9cb07_дочери мелиры.jfif</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>vt3ryvvrak</Fingerprint>
+      <Integrity>3cWdSdHxMXGTMdRWMlQ2wigiIvqMyMKtAMXuaqEpqxQ=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\4733f0a9-defa-4359-b7ae-fa461ea9cb07_дочери мелиры.jfif'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\526a594e-85a1-48bf-a22b-21ab528d3de5_опиумнаявойна.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/526a594e-85a1-48bf-a22b-21ab528d3de5_опиумнаявойна.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>rmwf4f6pco</Fingerprint>
+      <Integrity>De3TO/a1LdX4rXrG5w1uri2CvGCXVlUelSer9B1tkMY=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\526a594e-85a1-48bf-a22b-21ab528d3de5_опиумнаявойна.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\6520ccb4-06f5-47e5-a082-d1fbd997431d_злодей который меня убил 2.webp'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/6520ccb4-06f5-47e5-a082-d1fbd997431d_злодей который меня убил 2.webp</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>excj7hfv4u</Fingerprint>
+      <Integrity>zjyidsyHMRyBu8eUvrcuEoJ8U+EiKAkAMW3mbJWxqJ0=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\6520ccb4-06f5-47e5-a082-d1fbd997431d_злодей который меня убил 2.webp'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\6cfc1c8b-42fe-4b09-9a51-b31a9e87ac74_золотая империя.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/6cfc1c8b-42fe-4b09-9a51-b31a9e87ac74_золотая империя.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>l4yrnyv3gj</Fingerprint>
+      <Integrity>hdSUBt/xHQ4vdY1KNbCpAGK+d79RVswFlxSal5Yxo8c=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\6cfc1c8b-42fe-4b09-9a51-b31a9e87ac74_золотая империя.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\6f415a08-ec6b-4c8f-844b-133186c6dc57_жестокий принц.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/6f415a08-ec6b-4c8f-844b-133186c6dc57_жестокий принц.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>7jft2dsduv</Fingerprint>
+      <Integrity>HXYk11xqvSq1lZCprJV9WnEfA/5gwgy4oLaZQDoA+Tg=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\6f415a08-ec6b-4c8f-844b-133186c6dc57_жестокий принц.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\711e4c78-2f4d-4da8-8878-e4527026b9f5_серебряная река.webp'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/711e4c78-2f4d-4da8-8878-e4527026b9f5_серебряная река.webp</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>y9scgi506i</Fingerprint>
+      <Integrity>2v3zcco5EzmJty3vbhWbFgO51Tj1KPwnJe+r9MW/8X4=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\711e4c78-2f4d-4da8-8878-e4527026b9f5_серебряная река.webp'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\729ec85f-57ab-4e4f-b8aa-f67e906e7f29_голодные игры.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/729ec85f-57ab-4e4f-b8aa-f67e906e7f29_голодные игры.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>pj4jx5bvpp</Fingerprint>
+      <Integrity>xQLdJqmNxMJVbOQQEdwt83jb3q6PKtyE5vDqYIi2HZE=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\729ec85f-57ab-4e4f-b8aa-f67e906e7f29_голодные игры.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\88de0b04-cdd5-47fe-a9ab-fffab90fd492_пылающий бог.webp'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/88de0b04-cdd5-47fe-a9ab-fffab90fd492_пылающий бог.webp</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>ofmtqagx7s</Fingerprint>
+      <Integrity>1Bj4rsEP/OFSAP/1Hysu21H5xQGD0p++7eObsiOxwsw=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\88de0b04-cdd5-47fe-a9ab-fffab90fd492_пылающий бог.webp'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\a5a8a5e0-7208-42ba-808c-36b7e2c742e1_я стала злодейкой любовного романа.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/a5a8a5e0-7208-42ba-808c-36b7e2c742e1_я стала злодейкой любовного романа.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>j9lur065q8</Fingerprint>
+      <Integrity>J2LVLBTWpZplF7CiFGXpCWJ9gTulBpc0Cg3OaQvWD1A=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\a5a8a5e0-7208-42ba-808c-36b7e2c742e1_я стала злодейкой любовного романа.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\abc465da-0a0f-4b0e-b971-64f920b7ed37_МАРА и морок.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/abc465da-0a0f-4b0e-b971-64f920b7ed37_МАРА и морок.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>52w1vj0rbb</Fingerprint>
+      <Integrity>jcMtWZfrb/gp0Xl9/j4koK1Oei/Mnu4NPrA56LPN1pw=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\abc465da-0a0f-4b0e-b971-64f920b7ed37_МАРА и морок.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\b98d0e77-1f4c-44a4-aa16-9913f85b53ad_акадстих танец огня.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/b98d0e77-1f4c-44a4-aa16-9913f85b53ad_акадстих танец огня.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>15df6rpcvy</Fingerprint>
+      <Integrity>RZLei15l1HwrQm6LBc8Um9BfBs+MmKb1lkEKr89blrw=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\b98d0e77-1f4c-44a4-aa16-9913f85b53ad_акадстих танец огня.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\cb2b05bb-9f03-4849-a1f5-42add404fb7f_королева ничего.webp'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/cb2b05bb-9f03-4849-a1f5-42add404fb7f_королева ничего.webp</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>1pb0991kps</Fingerprint>
+      <Integrity>Nbi7knPfClVU+n8F099l5iDmoueMID/5j7yTmboHWtw=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\cb2b05bb-9f03-4849-a1f5-42add404fb7f_королева ничего.webp'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\cf0941fc-cc67-481e-acc9-db25b1834b54_медное королевство.jfif'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/cf0941fc-cc67-481e-acc9-db25b1834b54_медное королевство.jfif</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>ln1nr3w6wa</Fingerprint>
+      <Integrity>3zBMrkqszkSySW9vNH51TOfVAU5ydARvXndBWylhCpQ=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\cf0941fc-cc67-481e-acc9-db25b1834b54_медное королевство.jfif'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\d3f4be65-8fdb-4505-8c10-5b8f282d508f_орден крона банда изгоев.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/d3f4be65-8fdb-4505-8c10-5b8f282d508f_орден крона банда изгоев.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>ns4eszj71g</Fingerprint>
+      <Integrity>OfgAzjUJiZntm31kVO6HSo95eZKJBZAq2e1ZWlr5ebU=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\d3f4be65-8fdb-4505-8c10-5b8f282d508f_орден крона банда изгоев.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\dda0e1fd-2f11-400b-ab59-a5e31b0083ac_особенная тень.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/dda0e1fd-2f11-400b-ab59-a5e31b0083ac_особенная тень.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>j267iflrc8</Fingerprint>
+      <Integrity>hecUZ13j+IjVFx9aCE2h81xTz7G2mzm2N74FTR8ZtMg=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\dda0e1fd-2f11-400b-ab59-a5e31b0083ac_особенная тень.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\e527545f-a0e0-45cb-a523-23018b3d9522_авемария.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/e527545f-a0e0-45cb-a523-23018b3d9522_авемария.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>0ld4z44b0u</Fingerprint>
+      <Integrity>xLBvv/eINj4wH0ST8dVjbszYpf37OFP3xYUchilmdj8=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\e527545f-a0e0-45cb-a523-23018b3d9522_авемария.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\f7800f0f-e2d6-4f43-b676-1d345209c370_республика дракон.webp'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/f7800f0f-e2d6-4f43-b676-1d345209c370_республика дракон.webp</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>eabffnbqzj</Fingerprint>
+      <Integrity>5kHXWQiOIhM3nh7O3vGTeRsd7I8zR0uShoEbI/qgRHo=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\f7800f0f-e2d6-4f43-b676-1d345209c370_республика дракон.webp'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\fc40ae30-8f4d-4048-a179-74004399a201_иВспыхнетПламя.jpeg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Soulleaf</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Soulleaf</BasePath>
+      <RelativePath>uploads/covers/fc40ae30-8f4d-4048-a179-74004399a201_иВспыхнетПламя.jpeg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>t58rwsqtii</Fingerprint>
+      <Integrity>EVKwg98nu7ovljT1tIH4OmttnlVNUD3Q6LB4RbiJKc8=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\fc40ae30-8f4d-4048-a179-74004399a201_иВспыхнетПламя.jpeg'))</OriginalItemSpec>
+    </StaticWebAsset>
+  </ItemGroup>
+</Project>

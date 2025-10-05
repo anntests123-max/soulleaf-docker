@@ -1,0 +1,6 @@
+@Soulleaf_HostAddress = http://localhost:5102
+
+GET {{Soulleaf_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Soulleaf", "Soulleaf.csproj", "{F23953B3-0E90-21E5-A088-E7D5A349A17F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F23953B3-0E90-21E5-A088-E7D5A349A17F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F23953B3-0E90-21E5-A088-E7D5A349A17F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F23953B3-0E90-21E5-A088-E7D5A349A17F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F23953B3-0E90-21E5-A088-E7D5A349A17F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {77B6D6C8-1E10-42DC-A000-F95BAEC61B92}
+	EndGlobalSection
+EndGlobal

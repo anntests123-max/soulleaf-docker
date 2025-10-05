@@ -1,0 +1,206 @@
+/* BookDetails.module.css */
+.bookDetailsContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0;
+  min-height: calc(100vh - 80px - 4rem);
+}
+
+.bookContent {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.bookSidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.bookMain {
+  background: white;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 8px 32px rgba(86, 199, 184, 0.1);
+  border: 1px solid #e0f2f1;
+}
+
+.bookTitleSection {
+  margin-bottom: 2rem;
+  text-align: center;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #e0f2f1;
+}
+
+.titleInput {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #2c5530;
+  border: none;
+  text-align: center;
+  width: 100%;
+  margin-bottom: 0.5rem;
+  background: transparent;
+  transition: all 0.3s ease;
+  resize: none;
+  overflow: hidden;
+  line-height: 1.2;
+  display: block;
+  min-height: 3rem;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  font-family: inherit;
+  padding: 0;
+}
+
+.titleInput:focus {
+  outline: none;
+  background: #f0fdfa;
+  border-radius: 12px;
+  padding: 0.5rem;
+  border: 2px solid #56c7b8;
+}
+
+.authorInput {
+  font-size: 1.4rem;
+  color: #3c9c90;
+  border: none;
+  text-align: center;
+  width: 100%;
+  background: transparent;
+  transition: all 0.3s ease;
+  resize: none;
+  overflow: hidden;
+  line-height: 1.2;
+  display: block;
+  min-height: 1.8rem;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  font-family: inherit;
+  padding: 0;
+}
+
+.authorInput:focus {
+  outline: none;
+  background: #f0fdfa;
+  border-radius: 8px;
+  padding: 0.5rem;
+  border: 2px solid #56c7b8;
+}
+
+.tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid #e0f2e9;
+  padding-bottom: 0.5rem;
+}
+
+.tab {
+  padding: 0.75rem 1.5rem;
+  background: none;
+  border: none;
+  border-radius: 8px 8px 0 0;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  color: #6c757d;
+}
+
+.tab:hover {
+  background: #f0fdfa;
+  color: #3c9c90;
+}
+
+.tab.active {
+  background: #56c7b8;
+  color: white;
+  box-shadow: 0 -2px 8px rgba(86, 199, 184, 0.3);
+}
+
+.tabContent {
+  min-height: 400px;
+}
+
+.loading {
+  text-align: center;
+  padding: 3rem;
+  font-size: 1.2rem;
+  color: #3c9c90;
+}
+
+.error {
+  text-align: center;
+  padding: 2rem;
+  background: #ffeaea;
+  color: #d32f2f;
+  border-radius: 12px;
+  margin: 2rem;
+  border: 1px solid #ffcdd2;
+}
+
+.seriesInput {
+  background: transparent;
+  border: none;
+  color: #3c9c90;
+  font-size: 1.1rem;
+  font-style: italic;
+  width: 100%;
+  padding: 0;
+  margin: 0.5rem 0;
+  text-align: center;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.seriesInput:focus {
+  outline: none;
+  background: #f0fdfa;
+  border-radius: 6px;
+  padding: 0.5rem;
+  border: 2px solid #56c7b8;
+}
+
+/* Адаптивность */
+@media (max-width: 968px) {
+  .bookContent {
+    grid-template-columns: 1fr;
+  }
+  
+  .bookSidebar {
+    order: 2;
+  }
+  
+  .bookMain {
+    order: 1;
+  }
+  
+  .titleInput {
+    font-size: 2rem;
+  }
+  
+  .authorInput {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .bookDetailsContainer {
+    padding: 1rem;
+  }
+  
+  .bookMain {
+    padding: 1.5rem;
+  }
+  
+  .tabs {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .tab {
+    border-radius: 8px;
+    text-align: center;
+  }
+}

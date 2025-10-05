@@ -1,0 +1,316 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/14b559fa-5d4e-4a5f-83da-802d0cd84b79_злой король.dksp21sfl9.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\14b559fa-5d4e-4a5f-83da-802d0cd84b79_злой король.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"dksp21sfl9"},{"Name":"integrity","Value":"sha256-Iz3bRz9qbLrtD6in8OQPq39pWNqnE31Rzht5eN5BtPE="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/14b559fa-5d4e-4a5f-83da-802d0cd84b79_\u0437\u043B\u043E\u0439 \u043A\u043E\u0440\u043E\u043B\u044C.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"519097"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Iz3bRz9qbLrtD6in8OQPq39pWNqnE31Rzht5eN5BtPE=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 19:57:36 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/14b559fa-5d4e-4a5f-83da-802d0cd84b79_злой король.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\14b559fa-5d4e-4a5f-83da-802d0cd84b79_злой король.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Iz3bRz9qbLrtD6in8OQPq39pWNqnE31Rzht5eN5BtPE="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"519097"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Iz3bRz9qbLrtD6in8OQPq39pWNqnE31Rzht5eN5BtPE=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 19:57:36 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/1993621b-4edb-4211-9b82-c6550073bc48_орден крона армия свободы.13vqc5qiom.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\1993621b-4edb-4211-9b82-c6550073bc48_орден крона армия свободы.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"13vqc5qiom"},{"Name":"integrity","Value":"sha256-3f/DoRJ9mpAw3jLHixc2htzkVRS\u002BbyiVp7b3hW63GbY="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/1993621b-4edb-4211-9b82-c6550073bc48_\u043E\u0440\u0434\u0435\u043D \u043A\u0440\u043E\u043D\u0430 \u0430\u0440\u043C\u0438\u044F \u0441\u0432\u043E\u0431\u043E\u0434\u044B.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"43321"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00223f/DoRJ9mpAw3jLHixc2htzkVRS\u002BbyiVp7b3hW63GbY=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 19:57:00 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/1993621b-4edb-4211-9b82-c6550073bc48_орден крона армия свободы.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\1993621b-4edb-4211-9b82-c6550073bc48_орден крона армия свободы.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-3f/DoRJ9mpAw3jLHixc2htzkVRS\u002BbyiVp7b3hW63GbY="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"43321"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00223f/DoRJ9mpAw3jLHixc2htzkVRS\u002BbyiVp7b3hW63GbY=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 19:57:00 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/1e20142a-7b95-4dc1-80dd-56181a3cacd2_неночь.nhoclccgpg.webp">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\1e20142a-7b95-4dc1-80dd-56181a3cacd2_неночь.webp'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"nhoclccgpg"},{"Name":"integrity","Value":"sha256-\u002B6sk2nDJLmJyNG/WEr7FmGr9tCTa5pVilkAUXFWc1Ps="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/1e20142a-7b95-4dc1-80dd-56181a3cacd2_\u043D\u0435\u043D\u043E\u0447\u044C.webp"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"36112"},{"Name":"Content-Type","Value":"image/webp"},{"Name":"ETag","Value":"\u0022\u002B6sk2nDJLmJyNG/WEr7FmGr9tCTa5pVilkAUXFWc1Ps=\u0022"},{"Name":"Last-Modified","Value":"Sat, 30 Aug 2025 08:50:37 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/1e20142a-7b95-4dc1-80dd-56181a3cacd2_неночь.webp">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\1e20142a-7b95-4dc1-80dd-56181a3cacd2_неночь.webp'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-\u002B6sk2nDJLmJyNG/WEr7FmGr9tCTa5pVilkAUXFWc1Ps="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"36112"},{"Name":"Content-Type","Value":"image/webp"},{"Name":"ETag","Value":"\u0022\u002B6sk2nDJLmJyNG/WEr7FmGr9tCTa5pVilkAUXFWc1Ps=\u0022"},{"Name":"Last-Modified","Value":"Sat, 30 Aug 2025 08:50:37 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/238586ca-f29f-48a1-a421-b1e60739647a_латунныйГород.93niwqiuwp.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\238586ca-f29f-48a1-a421-b1e60739647a_латунныйГород.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"93niwqiuwp"},{"Name":"integrity","Value":"sha256-m1IbLZFd5D/A7n2QyyBl8qeYZrAYA9aPJnE9FBZ\u002BhQQ="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/238586ca-f29f-48a1-a421-b1e60739647a_\u043B\u0430\u0442\u0443\u043D\u043D\u044B\u0439\u0413\u043E\u0440\u043E\u0434.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"35583"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022m1IbLZFd5D/A7n2QyyBl8qeYZrAYA9aPJnE9FBZ\u002BhQQ=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 19:58:33 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/238586ca-f29f-48a1-a421-b1e60739647a_латунныйГород.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\238586ca-f29f-48a1-a421-b1e60739647a_латунныйГород.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-m1IbLZFd5D/A7n2QyyBl8qeYZrAYA9aPJnE9FBZ\u002BhQQ="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"35583"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022m1IbLZFd5D/A7n2QyyBl8qeYZrAYA9aPJnE9FBZ\u002BhQQ=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 19:58:33 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/265ff8aa-baf1-4605-9e98-65f5703ef0a0_годсгр.2i4yc07md9.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\265ff8aa-baf1-4605-9e98-65f5703ef0a0_годсгр.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"2i4yc07md9"},{"Name":"integrity","Value":"sha256-tjhAZzFf7VWIfzosimWIcUPtAtaPmmCbC4EY86o2/aU="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/265ff8aa-baf1-4605-9e98-65f5703ef0a0_\u0433\u043E\u0434\u0441\u0433\u0440.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"31400"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022tjhAZzFf7VWIfzosimWIcUPtAtaPmmCbC4EY86o2/aU=\u0022"},{"Name":"Last-Modified","Value":"Mon, 01 Sep 2025 16:35:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/265ff8aa-baf1-4605-9e98-65f5703ef0a0_годсгр.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\265ff8aa-baf1-4605-9e98-65f5703ef0a0_годсгр.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-tjhAZzFf7VWIfzosimWIcUPtAtaPmmCbC4EY86o2/aU="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"31400"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022tjhAZzFf7VWIfzosimWIcUPtAtaPmmCbC4EY86o2/aU=\u0022"},{"Name":"Last-Modified","Value":"Mon, 01 Sep 2025 16:35:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/27fbbf2a-5d52-4f01-8708-82fa86b2f382_господин демиург.9v3ogimuqe.jfif">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\27fbbf2a-5d52-4f01-8708-82fa86b2f382_господин демиург.jfif'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"9v3ogimuqe"},{"Name":"integrity","Value":"sha256-laHTb2s4OuNs4tn9vutH/L/DzX545rM/1lrTmgodGfU="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/27fbbf2a-5d52-4f01-8708-82fa86b2f382_\u0433\u043E\u0441\u043F\u043E\u0434\u0438\u043D \u0434\u0435\u043C\u0438\u0443\u0440\u0433.jfif"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"222414"},{"Name":"Content-Type","Value":"image/pjpeg"},{"Name":"ETag","Value":"\u0022laHTb2s4OuNs4tn9vutH/L/DzX545rM/1lrTmgodGfU=\u0022"},{"Name":"Last-Modified","Value":"Sat, 30 Aug 2025 08:46:36 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/27fbbf2a-5d52-4f01-8708-82fa86b2f382_господин демиург.jfif">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\27fbbf2a-5d52-4f01-8708-82fa86b2f382_господин демиург.jfif'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-laHTb2s4OuNs4tn9vutH/L/DzX545rM/1lrTmgodGfU="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"222414"},{"Name":"Content-Type","Value":"image/pjpeg"},{"Name":"ETag","Value":"\u0022laHTb2s4OuNs4tn9vutH/L/DzX545rM/1lrTmgodGfU=\u0022"},{"Name":"Last-Modified","Value":"Sat, 30 Aug 2025 08:46:36 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/3a3110a1-862a-4211-872c-0ad5140e878a_тень и кость.3wwzgxifaz.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\3a3110a1-862a-4211-872c-0ad5140e878a_тень и кость.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"3wwzgxifaz"},{"Name":"integrity","Value":"sha256-Q6X9spLNqAZUg3uU/0WxOtjWQJVmO6Lqqck\u002BoW30aaA="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/3a3110a1-862a-4211-872c-0ad5140e878a_\u0442\u0435\u043D\u044C \u0438 \u043A\u043E\u0441\u0442\u044C.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"96250"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Q6X9spLNqAZUg3uU/0WxOtjWQJVmO6Lqqck\u002BoW30aaA=\u0022"},{"Name":"Last-Modified","Value":"Sat, 30 Aug 2025 08:49:50 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/3a3110a1-862a-4211-872c-0ad5140e878a_тень и кость.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\3a3110a1-862a-4211-872c-0ad5140e878a_тень и кость.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Q6X9spLNqAZUg3uU/0WxOtjWQJVmO6Lqqck\u002BoW30aaA="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"96250"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Q6X9spLNqAZUg3uU/0WxOtjWQJVmO6Lqqck\u002BoW30aaA=\u0022"},{"Name":"Last-Modified","Value":"Sat, 30 Aug 2025 08:49:50 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/4112d91f-76da-4765-ad6f-c736cb5c7927_ментор черногопаука.9obhyw1mnd.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\4112d91f-76da-4765-ad6f-c736cb5c7927_ментор черногопаука.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"9obhyw1mnd"},{"Name":"integrity","Value":"sha256-WccbHPXizsBgE9/6wm2zecvI8OGGeB532MLwqy5f/R4="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/4112d91f-76da-4765-ad6f-c736cb5c7927_\u043C\u0435\u043D\u0442\u043E\u0440 \u0447\u0435\u0440\u043D\u043E\u0433\u043E\u043F\u0430\u0443\u043A\u0430.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"43149"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022WccbHPXizsBgE9/6wm2zecvI8OGGeB532MLwqy5f/R4=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 19:56:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/4112d91f-76da-4765-ad6f-c736cb5c7927_ментор черногопаука.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\4112d91f-76da-4765-ad6f-c736cb5c7927_ментор черногопаука.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-WccbHPXizsBgE9/6wm2zecvI8OGGeB532MLwqy5f/R4="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"43149"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022WccbHPXizsBgE9/6wm2zecvI8OGGeB532MLwqy5f/R4=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 19:56:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/4733f0a9-defa-4359-b7ae-fa461ea9cb07_дочери мелиры.jfif">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\4733f0a9-defa-4359-b7ae-fa461ea9cb07_дочери мелиры.jfif'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-3cWdSdHxMXGTMdRWMlQ2wigiIvqMyMKtAMXuaqEpqxQ="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"289707"},{"Name":"Content-Type","Value":"image/pjpeg"},{"Name":"ETag","Value":"\u00223cWdSdHxMXGTMdRWMlQ2wigiIvqMyMKtAMXuaqEpqxQ=\u0022"},{"Name":"Last-Modified","Value":"Sat, 30 Aug 2025 08:46:45 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/4733f0a9-defa-4359-b7ae-fa461ea9cb07_дочери мелиры.vt3ryvvrak.jfif">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\4733f0a9-defa-4359-b7ae-fa461ea9cb07_дочери мелиры.jfif'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"vt3ryvvrak"},{"Name":"integrity","Value":"sha256-3cWdSdHxMXGTMdRWMlQ2wigiIvqMyMKtAMXuaqEpqxQ="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/4733f0a9-defa-4359-b7ae-fa461ea9cb07_\u0434\u043E\u0447\u0435\u0440\u0438 \u043C\u0435\u043B\u0438\u0440\u044B.jfif"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"289707"},{"Name":"Content-Type","Value":"image/pjpeg"},{"Name":"ETag","Value":"\u00223cWdSdHxMXGTMdRWMlQ2wigiIvqMyMKtAMXuaqEpqxQ=\u0022"},{"Name":"Last-Modified","Value":"Sat, 30 Aug 2025 08:46:45 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/526a594e-85a1-48bf-a22b-21ab528d3de5_опиумнаявойна.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\526a594e-85a1-48bf-a22b-21ab528d3de5_опиумнаявойна.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-De3TO/a1LdX4rXrG5w1uri2CvGCXVlUelSer9B1tkMY="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"980019"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022De3TO/a1LdX4rXrG5w1uri2CvGCXVlUelSer9B1tkMY=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 19:59:09 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/526a594e-85a1-48bf-a22b-21ab528d3de5_опиумнаявойна.rmwf4f6pco.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\526a594e-85a1-48bf-a22b-21ab528d3de5_опиумнаявойна.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"rmwf4f6pco"},{"Name":"integrity","Value":"sha256-De3TO/a1LdX4rXrG5w1uri2CvGCXVlUelSer9B1tkMY="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/526a594e-85a1-48bf-a22b-21ab528d3de5_\u043E\u043F\u0438\u0443\u043C\u043D\u0430\u044F\u0432\u043E\u0439\u043D\u0430.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"980019"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022De3TO/a1LdX4rXrG5w1uri2CvGCXVlUelSer9B1tkMY=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 19:59:09 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/6520ccb4-06f5-47e5-a082-d1fbd997431d_злодей который меня убил 2.excj7hfv4u.webp">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\6520ccb4-06f5-47e5-a082-d1fbd997431d_злодей который меня убил 2.webp'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"excj7hfv4u"},{"Name":"integrity","Value":"sha256-zjyidsyHMRyBu8eUvrcuEoJ8U\u002BEiKAkAMW3mbJWxqJ0="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/6520ccb4-06f5-47e5-a082-d1fbd997431d_\u0437\u043B\u043E\u0434\u0435\u0439 \u043A\u043E\u0442\u043E\u0440\u044B\u0439 \u043C\u0435\u043D\u044F \u0443\u0431\u0438\u043B 2.webp"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"44136"},{"Name":"Content-Type","Value":"image/webp"},{"Name":"ETag","Value":"\u0022zjyidsyHMRyBu8eUvrcuEoJ8U\u002BEiKAkAMW3mbJWxqJ0=\u0022"},{"Name":"Last-Modified","Value":"Thu, 04 Sep 2025 15:55:01 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/6520ccb4-06f5-47e5-a082-d1fbd997431d_злодей который меня убил 2.webp">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\6520ccb4-06f5-47e5-a082-d1fbd997431d_злодей который меня убил 2.webp'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-zjyidsyHMRyBu8eUvrcuEoJ8U\u002BEiKAkAMW3mbJWxqJ0="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"44136"},{"Name":"Content-Type","Value":"image/webp"},{"Name":"ETag","Value":"\u0022zjyidsyHMRyBu8eUvrcuEoJ8U\u002BEiKAkAMW3mbJWxqJ0=\u0022"},{"Name":"Last-Modified","Value":"Thu, 04 Sep 2025 15:55:01 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/6cfc1c8b-42fe-4b09-9a51-b31a9e87ac74_золотая империя.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\6cfc1c8b-42fe-4b09-9a51-b31a9e87ac74_золотая империя.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-hdSUBt/xHQ4vdY1KNbCpAGK\u002Bd79RVswFlxSal5Yxo8c="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"743907"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022hdSUBt/xHQ4vdY1KNbCpAGK\u002Bd79RVswFlxSal5Yxo8c=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 19:07:23 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/6cfc1c8b-42fe-4b09-9a51-b31a9e87ac74_золотая империя.l4yrnyv3gj.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\6cfc1c8b-42fe-4b09-9a51-b31a9e87ac74_золотая империя.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"l4yrnyv3gj"},{"Name":"integrity","Value":"sha256-hdSUBt/xHQ4vdY1KNbCpAGK\u002Bd79RVswFlxSal5Yxo8c="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/6cfc1c8b-42fe-4b09-9a51-b31a9e87ac74_\u0437\u043E\u043B\u043E\u0442\u0430\u044F \u0438\u043C\u043F\u0435\u0440\u0438\u044F.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"743907"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022hdSUBt/xHQ4vdY1KNbCpAGK\u002Bd79RVswFlxSal5Yxo8c=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 19:07:23 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/6f415a08-ec6b-4c8f-844b-133186c6dc57_жестокий принц.7jft2dsduv.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\6f415a08-ec6b-4c8f-844b-133186c6dc57_жестокий принц.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"7jft2dsduv"},{"Name":"integrity","Value":"sha256-HXYk11xqvSq1lZCprJV9WnEfA/5gwgy4oLaZQDoA\u002BTg="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/6f415a08-ec6b-4c8f-844b-133186c6dc57_\u0436\u0435\u0441\u0442\u043E\u043A\u0438\u0439 \u043F\u0440\u0438\u043D\u0446.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"22146"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022HXYk11xqvSq1lZCprJV9WnEfA/5gwgy4oLaZQDoA\u002BTg=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 19:57:51 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/6f415a08-ec6b-4c8f-844b-133186c6dc57_жестокий принц.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\6f415a08-ec6b-4c8f-844b-133186c6dc57_жестокий принц.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-HXYk11xqvSq1lZCprJV9WnEfA/5gwgy4oLaZQDoA\u002BTg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"22146"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022HXYk11xqvSq1lZCprJV9WnEfA/5gwgy4oLaZQDoA\u002BTg=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 19:57:51 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/711e4c78-2f4d-4da8-8878-e4527026b9f5_серебряная река.webp">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\711e4c78-2f4d-4da8-8878-e4527026b9f5_серебряная река.webp'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-2v3zcco5EzmJty3vbhWbFgO51Tj1KPwnJe\u002Br9MW/8X4="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"85872"},{"Name":"Content-Type","Value":"image/webp"},{"Name":"ETag","Value":"\u00222v3zcco5EzmJty3vbhWbFgO51Tj1KPwnJe\u002Br9MW/8X4=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 21:00:47 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/711e4c78-2f4d-4da8-8878-e4527026b9f5_серебряная река.y9scgi506i.webp">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\711e4c78-2f4d-4da8-8878-e4527026b9f5_серебряная река.webp'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"y9scgi506i"},{"Name":"integrity","Value":"sha256-2v3zcco5EzmJty3vbhWbFgO51Tj1KPwnJe\u002Br9MW/8X4="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/711e4c78-2f4d-4da8-8878-e4527026b9f5_\u0441\u0435\u0440\u0435\u0431\u0440\u044F\u043D\u0430\u044F \u0440\u0435\u043A\u0430.webp"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"85872"},{"Name":"Content-Type","Value":"image/webp"},{"Name":"ETag","Value":"\u00222v3zcco5EzmJty3vbhWbFgO51Tj1KPwnJe\u002Br9MW/8X4=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 21:00:47 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/729ec85f-57ab-4e4f-b8aa-f67e906e7f29_голодные игры.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\729ec85f-57ab-4e4f-b8aa-f67e906e7f29_голодные игры.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-xQLdJqmNxMJVbOQQEdwt83jb3q6PKtyE5vDqYIi2HZE="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"189984"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022xQLdJqmNxMJVbOQQEdwt83jb3q6PKtyE5vDqYIi2HZE=\u0022"},{"Name":"Last-Modified","Value":"Fri, 29 Aug 2025 08:25:37 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/729ec85f-57ab-4e4f-b8aa-f67e906e7f29_голодные игры.pj4jx5bvpp.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\729ec85f-57ab-4e4f-b8aa-f67e906e7f29_голодные игры.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"pj4jx5bvpp"},{"Name":"integrity","Value":"sha256-xQLdJqmNxMJVbOQQEdwt83jb3q6PKtyE5vDqYIi2HZE="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/729ec85f-57ab-4e4f-b8aa-f67e906e7f29_\u0433\u043E\u043B\u043E\u0434\u043D\u044B\u0435 \u0438\u0433\u0440\u044B.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"189984"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022xQLdJqmNxMJVbOQQEdwt83jb3q6PKtyE5vDqYIi2HZE=\u0022"},{"Name":"Last-Modified","Value":"Fri, 29 Aug 2025 08:25:37 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/88de0b04-cdd5-47fe-a9ab-fffab90fd492_пылающий бог.ofmtqagx7s.webp">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\88de0b04-cdd5-47fe-a9ab-fffab90fd492_пылающий бог.webp'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"ofmtqagx7s"},{"Name":"integrity","Value":"sha256-1Bj4rsEP/OFSAP/1Hysu21H5xQGD0p\u002B\u002B7eObsiOxwsw="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/88de0b04-cdd5-47fe-a9ab-fffab90fd492_\u043F\u044B\u043B\u0430\u044E\u0449\u0438\u0439 \u0431\u043E\u0433.webp"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"36692"},{"Name":"Content-Type","Value":"image/webp"},{"Name":"ETag","Value":"\u00221Bj4rsEP/OFSAP/1Hysu21H5xQGD0p\u002B\u002B7eObsiOxwsw=\u0022"},{"Name":"Last-Modified","Value":"Fri, 29 Aug 2025 19:45:28 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/88de0b04-cdd5-47fe-a9ab-fffab90fd492_пылающий бог.webp">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\88de0b04-cdd5-47fe-a9ab-fffab90fd492_пылающий бог.webp'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-1Bj4rsEP/OFSAP/1Hysu21H5xQGD0p\u002B\u002B7eObsiOxwsw="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"36692"},{"Name":"Content-Type","Value":"image/webp"},{"Name":"ETag","Value":"\u00221Bj4rsEP/OFSAP/1Hysu21H5xQGD0p\u002B\u002B7eObsiOxwsw=\u0022"},{"Name":"Last-Modified","Value":"Fri, 29 Aug 2025 19:45:28 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/a5a8a5e0-7208-42ba-808c-36b7e2c742e1_я стала злодейкой любовного романа.j9lur065q8.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\a5a8a5e0-7208-42ba-808c-36b7e2c742e1_я стала злодейкой любовного романа.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"j9lur065q8"},{"Name":"integrity","Value":"sha256-J2LVLBTWpZplF7CiFGXpCWJ9gTulBpc0Cg3OaQvWD1A="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/a5a8a5e0-7208-42ba-808c-36b7e2c742e1_\u044F \u0441\u0442\u0430\u043B\u0430 \u0437\u043B\u043E\u0434\u0435\u0439\u043A\u043E\u0439 \u043B\u044E\u0431\u043E\u0432\u043D\u043E\u0433\u043E \u0440\u043E\u043C\u0430\u043D\u0430.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"340581"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022J2LVLBTWpZplF7CiFGXpCWJ9gTulBpc0Cg3OaQvWD1A=\u0022"},{"Name":"Last-Modified","Value":"Sat, 30 Aug 2025 09:15:54 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/a5a8a5e0-7208-42ba-808c-36b7e2c742e1_я стала злодейкой любовного романа.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\a5a8a5e0-7208-42ba-808c-36b7e2c742e1_я стала злодейкой любовного романа.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-J2LVLBTWpZplF7CiFGXpCWJ9gTulBpc0Cg3OaQvWD1A="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"340581"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022J2LVLBTWpZplF7CiFGXpCWJ9gTulBpc0Cg3OaQvWD1A=\u0022"},{"Name":"Last-Modified","Value":"Sat, 30 Aug 2025 09:15:54 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/abc465da-0a0f-4b0e-b971-64f920b7ed37_МАРА и морок.52w1vj0rbb.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\abc465da-0a0f-4b0e-b971-64f920b7ed37_МАРА и морок.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"52w1vj0rbb"},{"Name":"integrity","Value":"sha256-jcMtWZfrb/gp0Xl9/j4koK1Oei/Mnu4NPrA56LPN1pw="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/abc465da-0a0f-4b0e-b971-64f920b7ed37_\u041C\u0410\u0420\u0410 \u0438 \u043C\u043E\u0440\u043E\u043A.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"332324"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022jcMtWZfrb/gp0Xl9/j4koK1Oei/Mnu4NPrA56LPN1pw=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 21:02:43 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/abc465da-0a0f-4b0e-b971-64f920b7ed37_МАРА и морок.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\abc465da-0a0f-4b0e-b971-64f920b7ed37_МАРА и морок.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-jcMtWZfrb/gp0Xl9/j4koK1Oei/Mnu4NPrA56LPN1pw="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"332324"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022jcMtWZfrb/gp0Xl9/j4koK1Oei/Mnu4NPrA56LPN1pw=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 21:02:43 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/b98d0e77-1f4c-44a4-aa16-9913f85b53ad_акадстих танец огня.15df6rpcvy.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\b98d0e77-1f4c-44a4-aa16-9913f85b53ad_акадстих танец огня.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"15df6rpcvy"},{"Name":"integrity","Value":"sha256-RZLei15l1HwrQm6LBc8Um9BfBs\u002BMmKb1lkEKr89blrw="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/b98d0e77-1f4c-44a4-aa16-9913f85b53ad_\u0430\u043A\u0430\u0434\u0441\u0442\u0438\u0445 \u0442\u0430\u043D\u0435\u0446 \u043E\u0433\u043D\u044F.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"161286"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022RZLei15l1HwrQm6LBc8Um9BfBs\u002BMmKb1lkEKr89blrw=\u0022"},{"Name":"Last-Modified","Value":"Sat, 30 Aug 2025 09:17:21 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/b98d0e77-1f4c-44a4-aa16-9913f85b53ad_акадстих танец огня.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\b98d0e77-1f4c-44a4-aa16-9913f85b53ad_акадстих танец огня.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-RZLei15l1HwrQm6LBc8Um9BfBs\u002BMmKb1lkEKr89blrw="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"161286"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022RZLei15l1HwrQm6LBc8Um9BfBs\u002BMmKb1lkEKr89blrw=\u0022"},{"Name":"Last-Modified","Value":"Sat, 30 Aug 2025 09:17:21 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/cb2b05bb-9f03-4849-a1f5-42add404fb7f_королева ничего.1pb0991kps.webp">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\cb2b05bb-9f03-4849-a1f5-42add404fb7f_королева ничего.webp'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"1pb0991kps"},{"Name":"integrity","Value":"sha256-Nbi7knPfClVU\u002Bn8F099l5iDmoueMID/5j7yTmboHWtw="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/cb2b05bb-9f03-4849-a1f5-42add404fb7f_\u043A\u043E\u0440\u043E\u043B\u0435\u0432\u0430 \u043D\u0438\u0447\u0435\u0433\u043E.webp"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"33420"},{"Name":"Content-Type","Value":"image/webp"},{"Name":"ETag","Value":"\u0022Nbi7knPfClVU\u002Bn8F099l5iDmoueMID/5j7yTmboHWtw=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 19:57:25 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/cb2b05bb-9f03-4849-a1f5-42add404fb7f_королева ничего.webp">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\cb2b05bb-9f03-4849-a1f5-42add404fb7f_королева ничего.webp'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Nbi7knPfClVU\u002Bn8F099l5iDmoueMID/5j7yTmboHWtw="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"33420"},{"Name":"Content-Type","Value":"image/webp"},{"Name":"ETag","Value":"\u0022Nbi7knPfClVU\u002Bn8F099l5iDmoueMID/5j7yTmboHWtw=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 19:57:25 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/cf0941fc-cc67-481e-acc9-db25b1834b54_медное королевство.jfif">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\cf0941fc-cc67-481e-acc9-db25b1834b54_медное королевство.jfif'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-3zBMrkqszkSySW9vNH51TOfVAU5ydARvXndBWylhCpQ="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"149401"},{"Name":"Content-Type","Value":"image/pjpeg"},{"Name":"ETag","Value":"\u00223zBMrkqszkSySW9vNH51TOfVAU5ydARvXndBWylhCpQ=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 21:00:31 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/cf0941fc-cc67-481e-acc9-db25b1834b54_медное королевство.ln1nr3w6wa.jfif">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\cf0941fc-cc67-481e-acc9-db25b1834b54_медное королевство.jfif'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"ln1nr3w6wa"},{"Name":"integrity","Value":"sha256-3zBMrkqszkSySW9vNH51TOfVAU5ydARvXndBWylhCpQ="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/cf0941fc-cc67-481e-acc9-db25b1834b54_\u043C\u0435\u0434\u043D\u043E\u0435 \u043A\u043E\u0440\u043E\u043B\u0435\u0432\u0441\u0442\u0432\u043E.jfif"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"149401"},{"Name":"Content-Type","Value":"image/pjpeg"},{"Name":"ETag","Value":"\u00223zBMrkqszkSySW9vNH51TOfVAU5ydARvXndBWylhCpQ=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 21:00:31 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/d3f4be65-8fdb-4505-8c10-5b8f282d508f_орден крона банда изгоев.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\d3f4be65-8fdb-4505-8c10-5b8f282d508f_орден крона банда изгоев.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-OfgAzjUJiZntm31kVO6HSo95eZKJBZAq2e1ZWlr5ebU="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"258896"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022OfgAzjUJiZntm31kVO6HSo95eZKJBZAq2e1ZWlr5ebU=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 19:57:12 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/d3f4be65-8fdb-4505-8c10-5b8f282d508f_орден крона банда изгоев.ns4eszj71g.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\d3f4be65-8fdb-4505-8c10-5b8f282d508f_орден крона банда изгоев.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"ns4eszj71g"},{"Name":"integrity","Value":"sha256-OfgAzjUJiZntm31kVO6HSo95eZKJBZAq2e1ZWlr5ebU="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/d3f4be65-8fdb-4505-8c10-5b8f282d508f_\u043E\u0440\u0434\u0435\u043D \u043A\u0440\u043E\u043D\u0430 \u0431\u0430\u043D\u0434\u0430 \u0438\u0437\u0433\u043E\u0435\u0432.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"258896"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022OfgAzjUJiZntm31kVO6HSo95eZKJBZAq2e1ZWlr5ebU=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 19:57:12 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/dda0e1fd-2f11-400b-ab59-a5e31b0083ac_особенная тень.j267iflrc8.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\dda0e1fd-2f11-400b-ab59-a5e31b0083ac_особенная тень.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"j267iflrc8"},{"Name":"integrity","Value":"sha256-hecUZ13j\u002BIjVFx9aCE2h81xTz7G2mzm2N74FTR8ZtMg="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/dda0e1fd-2f11-400b-ab59-a5e31b0083ac_\u043E\u0441\u043E\u0431\u0435\u043D\u043D\u0430\u044F \u0442\u0435\u043D\u044C.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"265981"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022hecUZ13j\u002BIjVFx9aCE2h81xTz7G2mzm2N74FTR8ZtMg=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 21:04:08 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/dda0e1fd-2f11-400b-ab59-a5e31b0083ac_особенная тень.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\dda0e1fd-2f11-400b-ab59-a5e31b0083ac_особенная тень.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-hecUZ13j\u002BIjVFx9aCE2h81xTz7G2mzm2N74FTR8ZtMg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"265981"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022hecUZ13j\u002BIjVFx9aCE2h81xTz7G2mzm2N74FTR8ZtMg=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 21:04:08 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/e527545f-a0e0-45cb-a523-23018b3d9522_авемария.0ld4z44b0u.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\e527545f-a0e0-45cb-a523-23018b3d9522_авемария.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"0ld4z44b0u"},{"Name":"integrity","Value":"sha256-xLBvv/eINj4wH0ST8dVjbszYpf37OFP3xYUchilmdj8="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/e527545f-a0e0-45cb-a523-23018b3d9522_\u0430\u0432\u0435\u043C\u0430\u0440\u0438\u044F.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1474303"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022xLBvv/eINj4wH0ST8dVjbszYpf37OFP3xYUchilmdj8=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 19:06:32 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/e527545f-a0e0-45cb-a523-23018b3d9522_авемария.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\e527545f-a0e0-45cb-a523-23018b3d9522_авемария.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-xLBvv/eINj4wH0ST8dVjbszYpf37OFP3xYUchilmdj8="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"1474303"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022xLBvv/eINj4wH0ST8dVjbszYpf37OFP3xYUchilmdj8=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 19:06:32 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/f7800f0f-e2d6-4f43-b676-1d345209c370_республика дракон.eabffnbqzj.webp">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\f7800f0f-e2d6-4f43-b676-1d345209c370_республика дракон.webp'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"eabffnbqzj"},{"Name":"integrity","Value":"sha256-5kHXWQiOIhM3nh7O3vGTeRsd7I8zR0uShoEbI/qgRHo="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/f7800f0f-e2d6-4f43-b676-1d345209c370_\u0440\u0435\u0441\u043F\u0443\u0431\u043B\u0438\u043A\u0430 \u0434\u0440\u0430\u043A\u043E\u043D.webp"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"37984"},{"Name":"Content-Type","Value":"image/webp"},{"Name":"ETag","Value":"\u00225kHXWQiOIhM3nh7O3vGTeRsd7I8zR0uShoEbI/qgRHo=\u0022"},{"Name":"Last-Modified","Value":"Fri, 29 Aug 2025 19:46:11 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/f7800f0f-e2d6-4f43-b676-1d345209c370_республика дракон.webp">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\f7800f0f-e2d6-4f43-b676-1d345209c370_республика дракон.webp'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-5kHXWQiOIhM3nh7O3vGTeRsd7I8zR0uShoEbI/qgRHo="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"37984"},{"Name":"Content-Type","Value":"image/webp"},{"Name":"ETag","Value":"\u00225kHXWQiOIhM3nh7O3vGTeRsd7I8zR0uShoEbI/qgRHo=\u0022"},{"Name":"Last-Modified","Value":"Fri, 29 Aug 2025 19:46:11 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/fc40ae30-8f4d-4048-a179-74004399a201_иВспыхнетПламя.jpeg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\fc40ae30-8f4d-4048-a179-74004399a201_иВспыхнетПламя.jpeg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-EVKwg98nu7ovljT1tIH4OmttnlVNUD3Q6LB4RbiJKc8="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"112287"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022EVKwg98nu7ovljT1tIH4OmttnlVNUD3Q6LB4RbiJKc8=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 20:56:30 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Soulleaf/uploads/covers/fc40ae30-8f4d-4048-a179-74004399a201_иВспыхнетПламя.t58rwsqtii.jpeg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\covers\fc40ae30-8f4d-4048-a179-74004399a201_иВспыхнетПламя.jpeg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"t58rwsqtii"},{"Name":"integrity","Value":"sha256-EVKwg98nu7ovljT1tIH4OmttnlVNUD3Q6LB4RbiJKc8="},{"Name":"label","Value":"_content/Soulleaf/uploads/covers/fc40ae30-8f4d-4048-a179-74004399a201_\u0438\u0412\u0441\u043F\u044B\u0445\u043D\u0435\u0442\u041F\u043B\u0430\u043C\u044F.jpeg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"112287"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022EVKwg98nu7ovljT1tIH4OmttnlVNUD3Q6LB4RbiJKc8=\u0022"},{"Name":"Last-Modified","Value":"Thu, 28 Aug 2025 20:56:30 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>
